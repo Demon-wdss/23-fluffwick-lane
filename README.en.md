@@ -135,3 +135,17 @@ To see Scout tuck everyone in first, turn on **Daily schedule** under **Desktop*
 The app runs offline and uses cursor position for desktop interactions. Pet settings and friendships are stored locally. The app does not actively upload personal data.
 
 This repository provides application downloads and documentation. The application's source code is private. Please do not extract, redistribute, or commercially use the artwork without permission.
+
+## Copyright and Terms of Use
+
+© 2026 Demon-wdss. All rights reserved.
+
+23 Fluffwick Lane is an independently developed desktop pet application, available free of charge for personal, non-commercial use only.
+
+All applicable rights in the source code, character designs, animations, artwork, interface designs, and other creative content are reserved.
+
+Except as permitted by applicable law or platform terms, extracting, reusing, or selling artwork, repackaging or redistributing the application, falsely claiming authorship, or using the project commercially requires prior written permission from the rights holder.
+
+You are welcome to share official download links, personal experiences, screenshots, and gameplay videos.
+
+The application's source code is proprietary. Free access does not imply a waiver of intellectual property rights.
