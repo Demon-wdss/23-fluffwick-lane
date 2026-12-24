@@ -127,3 +127,11 @@ To see Scout tuck everyone in first, turn on **Daily schedule** under **Desktop*
 - **Backing up or moving.** Quit the app. Paste `%LOCALAPPDATA%\FluffDesktop` into the File Explorer address bar and copy the entire folder. The main save is `pets.json`. The previous one is `pets.json.bak`. Copying the app alone leaves your save behind.
 - **Save conflict.** Pause changes, back up the entire save folder and keep any `pets.json.conflict-*` files. The app tries to preserve the state at the time of the conflict. Later changes are not merged into these copies automatically. **Choosing No when asked to retry on exit discards unsaved changes.**
 - **Restoring a save.** Make sure all copies of the app are closed. Check the names and settings in the backups, then copy the one you want to `pets.json`. If you’re unsure, keep all the files for now.
+
+## Artwork and Privacy
+
+23 Fluffwick Lane is an independently developed Windows desktop pet app. The character artwork was created with AI assistance, with additional character design, asset selection, refinement, and animation work.
+
+The app runs offline and uses cursor position for desktop interactions. Pet settings and friendships are stored locally. The app does not actively upload personal data.
+
+This repository provides application downloads and documentation. The application's source code is private. Please do not extract, redistribute, or commercially use the artwork without permission.
